@@ -1,0 +1,2 @@
+NDO BUCKETS V2.0
+ZIP entpacken. Alle Dateien gemeinsam auf einem HTTPS-Webhosting bereitstellen (z.B. GitHub Pages). URL in Safari öffnen, Teilen, Zum Home-Bildschirm. App online starten, danach Flugmodus testen. Alte Trainingsdaten in V1.5 exportieren und in der neuen App importieren. Regelmäßig JSON-Sicherung erstellen. Keine Cloud-Synchronisierung.
